@@ -48,7 +48,7 @@ Developing advanced knowledge and practical experience in microbiology, microbia
 - Anaerobic digestion research
 - Experimental planning and laboratory safety
 
-### BSc – [Use the exact degree title from your certificate]
+### BSc – Botany,zoology,chemistry(BZC)
 **Osmania University, India**
 
 Developed a multidisciplinary foundation in biological and chemical sciences through academic coursework and laboratory practicals.
