@@ -107,4 +107,4 @@ BSc Life Sciences
 ---
 
 *This repository is a record of my ongoing academic learning and professional development in microbiology.*
-## Research Skills and Professional Development
+## Research Skills and Professional Development.
