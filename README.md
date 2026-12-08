@@ -6,7 +6,7 @@ Welcome to my Microbiology Practical Skills Portfolio.
 
 I am an MSc Microbiology with Advanced Practice student at Teesside University, UK. This repository documents my learning, practical laboratory techniques and developing skills in microbiology.
 
-## Laboratory Skills
+## Laboratory Skills and Techniques
 
 - Aseptic techniques
 - Microbial cultivation
@@ -52,6 +52,9 @@ Exploring microbial processes involved in anaerobic digestion through my MSc int
 MSc Microbiology with Advanced Practice – Teesside University, UK
 
 BSc Life Sciences
+## Researcher Profile
+
+- ORCID: https://orcid.org/0009-0008-2087-7113
 
 ---
 
