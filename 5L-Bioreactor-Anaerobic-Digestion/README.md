@@ -82,3 +82,24 @@ Setting up the TAD control unit and connecting the acid and base containers for 
 The assembled 5-litre bioreactor system, showing the completed setup ready for microbial cultivation.
 
 ![Complete Bioreactor](./bioreactor%20lab%204.jpeg)
+
+## Bioreactor Operation and Microbial Cultivation
+
+After learning about the main components of the 5-litre bioreactor, I took part in preparing and operating the system under supervision.
+
+### Practical Activities
+
+- Prepared 4 litres of LB culture medium.
+- Assisted with bioreactor assembly and reconnection of components.
+- Took part in sterilisation and preparation of the bioreactor.
+- Learned about the inoculation, sampling and harvest ports.
+- Introduced the approved *Escherichia coli* K-12 culture under supervision.
+- Connected the bioreactor to the control tablet.
+- Learned to monitor temperature, pH, stirring and automatic acid/base control.
+- Observed the bioreactor operating and the medium being mixed.
+
+### Learning Outcomes
+
+This work helped me understand how a bioreactor supports microbial cultivation under controlled conditions. I also developed practical awareness of equipment assembly, contamination prevention, sterilisation and monitoring operating parameters.
+
+I learned that observing the equipment operating does not by itself confirm microbial growth. Further measurements and analysis are needed to evaluate microbial growth.
