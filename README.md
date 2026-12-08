@@ -66,7 +66,7 @@ Developing advanced knowledge and practical experience in microbiology, microbia
 - Microbial cultivation
 - Serial dilution and microbial enumeration
 - Bacterial colony counting and CFU calculations
-- Bioreactor operation and monitoring
+- developing experience in Bioreactor operation and monitoring
 - Anaerobic digestion research
 - Experimental planning and laboratory safety
 
