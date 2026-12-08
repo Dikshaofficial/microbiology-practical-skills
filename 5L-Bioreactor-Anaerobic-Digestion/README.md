@@ -56,16 +56,26 @@ Ongoing – MSc Internship Project, Teesside University
 
 ## Laboratory Setup
 
-The following photographs document the 5-litre bioreactor setup used during my MSc internship.
+The following photographs document the 5-litre bioreactor setup used during my MSc internship at Teesside University.
 
 ### Bioreactor Photographs
 
-![Bioreactor Setup](bioreactor%20lab.jpeg)
+**Photograph 1 – Bioreactor Setup**
 
-![Bioreactor Setup 1](bioreactor%20lab%201.jpeg)
+![Bioreactor Setup](./bioreactor%20lab.jpeg)
 
-![Bioreactor Setup 2](bioreactor%20lab%202.jpeg)
+**Photograph 2 – Bioreactor Setup**
 
-![Bioreactor Setup 3](bioreactor%20lab%203.jpeg)
+![Bioreactor Setup 1](./bioreactor%20lab%201.jpeg)
 
-![Bioreactor Setup 4](bioreactor%20lab%204.jpeg)
+**Photograph 3 – Bioreactor Setup**
+
+![Bioreactor Setup 2](./bioreactor%20lab%202.jpeg)
+
+**Photograph 4 – Bioreactor Setup**
+
+![Bioreactor Setup 3](./bioreactor%20lab%203.jpeg)
+
+**Photograph 5 – Bioreactor Setup**
+
+![Bioreactor Setup 4](./bioreactor%20lab%204.jpeg)
