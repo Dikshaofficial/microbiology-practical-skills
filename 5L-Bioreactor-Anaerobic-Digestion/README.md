@@ -54,28 +54,31 @@ Ongoing – MSc Internship Project, Teesside University
 
 *This project page documents my learning and practical development throughout my microbiology internship. Further experimental methods, observations and findings will be added as the project progresses.*
 
-## Laboratory Setup
+## Laboratory Setup – 5-Litre Bioreactor
 
-The following photographs document the 5-litre bioreactor setup used during my MSc internship at Teesside University.
+The following photographs show different stages of preparing, assembling and setting up the 5-litre bioreactor during my MSc internship at Teesside University.
 
-### Bioreactor Photographs
+### Photograph 1 – Preparation of LB Culture Medium
+Preparation of LB medium for microbial cultivation in the 5-litre bioreactor.
 
-**Photograph 1 – Bioreactor Setup**
+![LB Medium](./bioreactor%20lab.jpeg)
 
-![Bioreactor Setup](./bioreactor%20lab.jpeg)
+### Photograph 2 – Bioreactor Parameter Setup
+Setting up and understanding the main operating parameters, including temperature, pH, acid and base control, and stirring.
 
-**Photograph 2 – Bioreactor Setup**
+![Parameter Setup](./bioreactor%20lab%201.jpeg)
 
-![Bioreactor Setup 1](./bioreactor%20lab%201.jpeg)
+### Photograph 3 – Bioreactor Dismantling and Connections
+Dismantling and reconnecting the bioreactor components, including connecting the 5-litre bioreactor vessel to the control unit.
 
-**Photograph 3 – Bioreactor Setup**
+![Bioreactor Connections](./bioreactor%20lab%202.jpeg)
 
-![Bioreactor Setup 2](./bioreactor%20lab%202.jpeg)
+### Photograph 4 – TAD Control Unit and Acid/Base Containers
+Setting up the TAD control unit and connecting the acid and base containers for automated pH adjustment.
 
-**Photograph 4 – Bioreactor Setup**
+![Control Unit Setup](./bioreactor%20lab%203.jpeg)
 
-![Bioreactor Setup 3](./bioreactor%20lab%203.jpeg)
+### Photograph 5 – Complete 5-Litre Bioreactor Setup
+The assembled 5-litre bioreactor system, showing the completed setup ready for microbial cultivation.
 
-**Photograph 5 – Bioreactor Setup**
-
-![Bioreactor Setup 4](./bioreactor%20lab%204.jpeg)
+![Complete Bioreactor](./bioreactor%20lab%204.jpeg)
