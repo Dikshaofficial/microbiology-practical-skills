@@ -31,6 +31,54 @@ Learning about microbial growth, culture media and laboratory cultivation techni
 ### 4. Anaerobic Digestion
 Exploring microbial processes involved in anaerobic digestion through my MSc internship learning.
 
+## Academic Background and Practical Training
+
+### BSc – Botany, Zoology and Chemistry (BZC)
+Osmania University, India
+
+Developed a multidisciplinary foundation in biological and chemical sciences through academic coursework and laboratory practicals.
+
+**Laboratory and Practical Skills**
+- Aseptic techniques
+- Gram staining and differential staining
+- Bright-field microscopy
+- Biochemical assays
+- Spectrophotometric analysis
+- Titrimetric analysis
+- Preparation of laboratory solutions and reagents
+- Experimental observation and scientific record-keeping
+
+**Scientific Knowledge**
+- Botany and Plant Pathology
+- Zoology and Biological Diversity
+- Cell and Molecular Biology
+- Genetics
+- Immunology
+- Biochemistry
+- Organic and Analytical Chemistry
+
+### MSc – Microbiology with Advanced Practice
+Teesside University, United Kingdom
+
+Developing advanced knowledge and practical experience in microbiology, microbial biotechnology and research.
+
+**Research and Laboratory Learning**
+- Microbial cultivation
+- Serial dilution and microbial enumeration
+- Bacterial colony counting and CFU calculations
+- Bioreactor operation and monitoring
+- Anaerobic digestion research
+- Experimental planning and laboratory safety
+
+## Technical and Research Skills
+
+**Microbiology:** Microbial cultivation, aseptic techniques, staining, colony counting and microbial enumeration.
+
+**Analytical Techniques:** Spectrophotometry, pH measurement, biochemical assays and titrimetric analysis.
+
+**Research Skills:** Experimental observation, laboratory documentation, scientific literature review and report writing.
+
+**Developing Technical Skills:** Python, bioinformatics and scientific data analysis.
 ## Research Interests
 
 - Medical Microbiology
