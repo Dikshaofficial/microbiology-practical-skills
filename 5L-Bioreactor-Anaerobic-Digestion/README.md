@@ -2,10 +2,6 @@
 
 ## Project Overview
 
-As part of my MSc Microbiology with Advanced Practice at Teesside Univer# 5-Litre Bioreactor and Anaerobic Digestion Research 🧫
-
-## Project Overview
-
 As part of my MSc Microbiology with Advanced Practice at Teesside University, I am undertaking an internship project focused on understanding microbial cultivation and anaerobic digestion using a 5-litre bioreactor.
 
 The project aims to explore how microorganisms grow under controlled conditions and how bioreactor systems can be used to study anaerobic digestion processes.
