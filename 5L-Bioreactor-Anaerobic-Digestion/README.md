@@ -54,3 +54,18 @@ Ongoing – MSc Internship Project, Teesside University
 
 *This project page documents my learning and practical development throughout my microbiology internship. Further experimental methods, observations and findings will be added as the project progresses.*
 
+## Laboratory Setup
+
+The following photographs document the 5-litre bioreactor setup used during my MSc internship.
+
+### Bioreactor Photographs
+
+![Bioreactor Setup](bioreactor%20lab.jpeg)
+
+![Bioreactor Setup 1](bioreactor%20lab%201.jpeg)
+
+![Bioreactor Setup 2](bioreactor%20lab%202.jpeg)
+
+![Bioreactor Setup 3](bioreactor%20lab%203.jpeg)
+
+![Bioreactor Setup 4](bioreactor%20lab%204.jpeg)
